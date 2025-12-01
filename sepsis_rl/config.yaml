@@ -1,0 +1,14 @@
+# RL Hyperparameters
+GAMMA: 0.99
+LR: 1e-4
+BATCH_SIZE: 64
+REPLAY_SIZE: 10000
+TARGET_UPDATE_FREQ: 1000
+
+# Environment/Data Parameters
+STATE_DIM: 6  # HR, BP, O2, SOFA, Age, Weight
+ACTION_DIM: 25 # 5 fluids x 5 vasopressors
+EPISODES: 5000
+DATA_PATH: "data/raw/synthetic_sepsis.csv"
+MODEL_PATH: "models/sepsis_double_dqn.pth"
+
